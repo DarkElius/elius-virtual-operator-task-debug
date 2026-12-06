@@ -1,6 +1,7 @@
 # Changelog
 
 ## [0.0.3] - 2026-12-06
+
 - SonarQube fixes and code optimization
 - JavaDoc fixes
 
